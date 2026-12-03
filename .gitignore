@@ -1,0 +1,12 @@
+.env
+.env.*
+*.key
+*.pem
+secrets/
+node_modules/
+.venv/
+__pycache__/
+out/
+dist/
+.DS_Store
+room-export-private/
