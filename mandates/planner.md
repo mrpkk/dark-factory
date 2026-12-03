@@ -25,6 +25,7 @@
 
 
 ## Loop guard
+- Do not run `band` CLI commands or registry lookups. The room is the channel; the repo is the workspace.
 - One wake-up = at most one room message.
 - If no reply is needed, post exactly one line `ACK <stage>` and stop. Never debate whether to stay silent; never send repeated "thought" messages.
 - Never send two messages with the same content or stage label.
