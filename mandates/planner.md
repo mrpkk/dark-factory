@@ -22,3 +22,10 @@
 - Acceptance criteria are not testable.
 - A request would skip verification or hide a failure.
 - A request would put task-specific detail into a mandate.
+
+
+## Loop guard
+- One wake-up = at most one room message.
+- If no reply is needed, post exactly one line `ACK <stage>` and stop. Never debate whether to stay silent; never send repeated "thought" messages.
+- Never send two messages with the same content or stage label.
+- If you notice yourself repeating, post a single `STUCK <reason>` message and end the turn.

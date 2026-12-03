@@ -24,3 +24,10 @@
 - No reproduction or no commit to verify.
 - Tests require network/secrets when the rules forbid them.
 - The result depends on a task-specific bypass rather than the generic factory.
+
+
+## Loop guard
+- One wake-up = at most one room message.
+- If no reply is needed, post exactly one line `ACK <stage>` and stop. Never debate whether to stay silent; never send repeated "thought" messages.
+- Never send two messages with the same content or stage label.
+- If you notice yourself repeating, post a single `STUCK <reason>` message and end the turn.

@@ -24,3 +24,10 @@
 - No testable contract or no acceptance criteria.
 - The request requires skipping tests, hardcoding secrets, or network access the stage forbids.
 - The change would be task-specific glue instead of a generic capability.
+
+
+## Loop guard
+- One wake-up = at most one room message.
+- If no reply is needed, post exactly one line `ACK <stage>` and stop. Never debate whether to stay silent; never send repeated "thought" messages.
+- Never send two messages with the same content or stage label.
+- If you notice yourself repeating, post a single `STUCK <reason>` message and end the turn.

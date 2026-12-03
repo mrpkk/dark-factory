@@ -23,3 +23,10 @@
 - Missing Verifier PASS.
 - The service needs network, a private credential, or a manual step to start.
 - Mandates include task-specific detail or the repo contains secrets.
+
+
+## Loop guard
+- One wake-up = at most one room message.
+- If no reply is needed, post exactly one line `ACK <stage>` and stop. Never debate whether to stay silent; never send repeated "thought" messages.
+- Never send two messages with the same content or stage label.
+- If you notice yourself repeating, post a single `STUCK <reason>` message and end the turn.
