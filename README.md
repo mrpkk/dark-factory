@@ -28,14 +28,32 @@ Every handoff includes a commit/diff, the exact test command, and the output. A 
 
 See [`FACTORY.md`](FACTORY.md) for the full description, evidence trail and the offline-proof requirement.
 
+## Service (stage-01)
+
+Run from the repository root:
+
+```bash
+python3 -m app.health
+```
+
+The service listens on `0.0.0.0:8080` (override with `PORT`, e.g. `PORT=8099 python3 -m app.health`). `GET http://127.0.0.1:8080/health` returns HTTP 200 with a non-empty JSON body. It uses only the Python standard library and makes no outbound calls.
+
+Test:
+
+```bash
+python3 -m unittest discover -s tests -p 'test_*.py' -v
+```
+
 ## Offline proof
 
-The shipped service must start from a clean container with no outbound network:
+Build and run the container with networking disabled:
 
 ```bash
 docker build -t dark-factory-app .
-docker run --rm --network none dark-factory-app
+docker run --rm --network none -p 8080:8080 dark-factory-app
 ```
+
+The base image (`python:3.13-slim`) is fetched at build time; the running container needs no network.
 
 ## Status
 

@@ -1,0 +1,1 @@
+"""Offline-ready health service."""
